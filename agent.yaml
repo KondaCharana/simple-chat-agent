@@ -1,0 +1,4 @@
+name: simple-chat-agent
+description: Simple conversational chatbot using Gemini
+entry_point: agent.run
+runtime: python311
